@@ -26,7 +26,7 @@ public class ComandaPersonalizadaBuilder implements PedidoBuilder {
     @Override
     public void buildAcompanhamento() {
         if (pedidoCliente.isIncluirAcompanhamento()){
-            comanda.adicionarInstrucao("Preparar: " + pedidoCliente.getTipoBebida() + " como acompanhamento");
+            comanda.adicionarInstrucao("Preparar: " + pedidoCliente.getTipoAcompanhamento() + " como acompanhamento");
         }
     }
 
